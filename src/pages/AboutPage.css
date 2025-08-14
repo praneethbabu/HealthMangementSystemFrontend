@@ -1,0 +1,49 @@
+.about-hero {
+  background: linear-gradient(to right, #3a47d5, #00d2ff);
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  opacity: 0.9;
+}
+
+.about-section {
+  padding: 60px 20px;
+  background-color: #f8f9fb;
+}
+
+.about-container {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.about-container h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.about-container p,
+.about-container ul {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+}
+
+.about-container ul {
+  list-style: none;
+  padding: 0;
+}
+
+.about-container li {
+  margin: 12px 0;
+}

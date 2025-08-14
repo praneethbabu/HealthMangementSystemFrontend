@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+.create-patient-container {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.9);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+  color: #1f2937;
+  transition: all 0.3s ease-in-out;
+}
+
+.create-patient-container h2 {
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  color: #1363df;
+  text-align: center;
+  font-weight: 600;
+}
+
+.patient-form .form-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.patient-form label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: #111827;
+}
+
+.patient-form input,
+.patient-form select,
+.patient-form textarea {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 1rem;
+  border: 1.8px solid #d1d5db;
+  border-radius: 12px;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+  background-color: #ffffff;
+  color: #111;
+}
+
+.patient-form input:focus,
+.patient-form select:focus,
+.patient-form textarea:focus {
+  border-color: #1363df;
+  box-shadow: 0 0 0 4px rgba(19, 99, 223, 0.2);
+}
+
+.patient-form textarea {
+  resize: vertical;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(to right, #1363df, #1e40af);
+  border: none;
+  border-radius: 14px;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+  box-shadow: 0 10px 20px rgba(19, 99, 223, 0.2);
+}
+
+.submit-button:hover {
+  background: linear-gradient(to right, #1e40af, #1363df);
+  transform: translateY(-2px);
+}
+
+.error-message {
+  color: #dc2626;
+  background: #fee2e2;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  text-align: center;
+  font-weight: 500;
+  box-shadow: 0 5px 12px rgba(220, 38, 38, 0.1);
+}

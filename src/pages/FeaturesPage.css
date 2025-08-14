@@ -1,0 +1,89 @@
+/* FeaturesPage.css */
+.features-page-container {
+    background-color: #111111;
+    color: #ffffff;
+    padding: 50px 10%;
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+  }
+  
+  .hero-section {
+    margin-bottom: 50px;
+    padding: 50px 0;
+    background: linear-gradient(135deg, rgba(0, 0, 0, 0.7), rgba(34, 34, 34, 0.7)), url('https://acropolium.com/img/articles/healthcare-management-system-development/img10.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 8px;
+  }
+  
+  .hero-title {
+    font-size: 3rem;
+    color: #ffcc00;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .hero-description {
+    font-size: 1.5rem;
+    color: #ffffff;
+    line-height: 1.6;
+  }
+  
+  .features-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+  }
+  
+  .feature-item {
+    background-color: #222222;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .feature-item:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.3);
+  }
+  
+  .feature-icon {
+    font-size: 3rem;
+    color: #ffcc00;
+    margin-bottom: 20px;
+  }
+  
+  .feature-title {
+    font-size: 1.8rem;
+    color: #ffcc00;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+  }
+  
+  .feature-description {
+    font-size: 1rem;
+    color: #e0e0e0;
+    line-height: 1.5;
+    padding-bottom: 15px;
+  }
+  
+  @media (max-width: 768px) {
+    .features-page-container {
+      padding: 40px 5%;
+    }
+  
+    .hero-title {
+      font-size: 2.5rem;
+    }
+  
+    .hero-description {
+      font-size: 1.2rem;
+    }
+  
+    .feature-item {
+      padding: 15px;
+    }
+  }
+  

@@ -1,0 +1,90 @@
+.view-updates-page {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8fafd;
+    color: #333;
+    min-height: 100vh;
+  }
+  
+  .updates-hero {
+    background: linear-gradient(to right, #6ec6ff, #2196f3);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+  }
+  
+  .updates-hero h2 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .updates-hero p {
+    font-size: 1.1rem;
+    opacity: 0.95;
+  }
+  
+  .updates-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    gap: 20px;
+  }
+  
+  .update-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+  }
+  
+  .update-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  .update-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+  }
+  
+  .status-badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+  }
+  
+  .badge-completed {
+    background-color: #c8e6c9;
+    color: #2e7d32;
+  }
+  
+  .badge-pending {
+    background-color: #ffe0b2;
+    color: #ef6c00;
+  }
+  
+  .mark-btn {
+    margin-top: 10px;
+    padding: 10px 16px;
+    background-color: #2196f3;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .mark-btn:hover {
+    background-color: #1976d2;
+  }
+  
+  .loading-text,
+  .no-updates {
+    text-align: center;
+    font-size: 1.2rem;
+    margin-top: 40px;
+  }
+  

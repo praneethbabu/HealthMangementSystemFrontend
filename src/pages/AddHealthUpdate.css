@@ -1,0 +1,71 @@
+.add-health-container {
+  max-width: 500px;
+  margin: 60px auto;
+  background-color: #fdfdfd;
+  border-radius: 10px;
+  padding: 30px 40px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  font-family: 'Poppins', sans-serif;
+}
+
+.form-title {
+  text-align: center;
+  color: #2d87f0;
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+.health-form .form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.health-form label {
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #333;
+}
+
+.health-form input[type="text"],
+.health-form input[type="date"] {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+  transition: border-color 0.3s ease;
+}
+
+.health-form input:focus {
+  border-color: #2d87f0;
+  outline: none;
+}
+
+.checkbox-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.submit-button {
+  width: 100%;
+  padding: 12px;
+  background-color: #2d87f0;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.submit-button:hover {
+  background-color: #1a6ab8;
+}
+
+.submit-button:disabled {
+  background-color: #a6c8f5;
+  cursor: not-allowed;
+}
